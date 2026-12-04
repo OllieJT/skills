@@ -13,10 +13,10 @@ When a choice would add, change, or broaden a principle, use `develop-taste` to 
 
 ## Read the design doc
 
-Read the design doc in full before designing. The doc records intent; the code records values. Read the doc for what each principle should achieve and where it applies, and the code (tokens, components, and the stylesheets the doc references) for the values that realise it.
+Read the design doc in full before designing. The doc records intent; the code records values. Read the doc for what each principle should achieve, and the code (tokens, components, and the stylesheets the doc references) for the values that realise it.
 
-- Within a principle's scope, follow it.
-- Outside its scope, work from its intent rather than stretching its wording.
+- Apply every principle to the work in front of you. A principle with a **Limited to:** line governs only the cases it names.
+- When a decision falls outside every principle, use `develop-taste` to settle it with the user.
 - When the doc and the code disagree, raise it with the user rather than choosing one.
 
 ## Ground it in the subject

@@ -1,15 +1,30 @@
 # Principles
 
-A principle describes how elements relate and the effect they create: headings that dominate supporting text, generous space between groups, restrained accent color. It guides different components and screen sizes while preserving the intended character.
+A principle describes how elements relate and the effect they create: headings that dominate supporting text, generous space between groups, restrained accent color. It governs every component and screen size while preserving the intended character.
 
 ## Anatomy
 
 Each principle states:
 
+- **Title:** the relationship or quality it governs ("Grouped density"), never a component or screen.
 - **Relationship and effect:** the design relationship or approach it guides, and what that achieves.
-- **Scope:** where it applies, including boundaries that materially affect its use.
+- **Limited to** (optional): the only cases the principle governs, present only when the user narrowed it.
 
-> **Dashboard density:** Keep related metrics close enough to scan together, with stronger separation between groups. Prioritise simultaneous visibility while preserving clear grouping and readable labels.
+> **Grouped density:** Keep related items close enough to scan together, with stronger separation between groups. Prioritise simultaneous visibility while preserving clear grouping and readable labels.
+
+> **Compact rows:** Keep rows short enough that a full set fits on screen without scrolling.
+>
+> **Limited to:** data tables and lists the user scans to compare entries.
+
+## What the doc holds
+
+Before every save, check the design doc holds only:
+
+- the fixed preamble from [TEMPLATE.md](TEMPLATE.md)
+- one heading per discipline
+- confirmed principles, in the anatomy above
+
+Everything else has another home: values in the code, open questions in `Taste` issues, demos and exploration artifacts nowhere. Component inventories and decision history belong to the code and its history.
 
 ## Intent here, values in code
 
@@ -26,21 +41,20 @@ When feedback is phrased as a contrast, explore what the distinction means to th
 
 If the intended quality is still unclear, keep exploring before documenting.
 
-## Scope
+## Reach
 
-A preference holds for the context it was tested in. Discuss what made it work and confirm its scope before applying it more broadly.
+A principle is universal: it governs every screen and component. A comparison tests it on one representative screen, so at confirmation ask the user whether it holds everywhere or only within a limit. Record **Limited to:** only when the user names a limit.
 
-- **Tested:** the user prefers a compact dashboard.
-- **Not established:** dense layouts throughout the project.
+**Limited to:** narrows what the principle governs. Where the principle currently appears is a fact about the code, and stays out of the doc.
 
 ## Self-contained
 
-The design doc carries the reasoning and distinctions needed to apply each principle. Leave demos and exploration artifacts out of it. A principle may point to the source file that implements it, such as the global stylesheet, but must read fully without opening that file.
+The design doc carries the reasoning and distinctions needed to apply each principle. A principle may point to the source file that implements it, such as the global stylesheet, but must read fully without opening that file.
 
 ## Confirming
 
-Before saving, show the proposed wording and scope, covering only qualities the user chose between in a narrow round. When feedback supports visually different interpretations, compare them before asking the user to choose.
+Before saving, show the proposed wording and its reach (universal, or the named limit), covering only qualities the user chose between in a narrow round. When feedback supports visually different interpretations, compare them before asking the user to choose.
 
 ## Revising
 
-When feedback conflicts with a principle, decide with the user whether its wording, scope, or intended effect should change. Prefer revising, merging, or removing the principle over adding an exception.
+When feedback conflicts with a principle, decide with the user whether its wording, limit, or intended effect should change. Prefer revising, merging, or removing the principle over adding an exception.

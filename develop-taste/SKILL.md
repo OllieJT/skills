@@ -5,22 +5,32 @@ disable-model-invocation: true
 user-invocable: true
 ---
 
-Taste must be derived from the user and demonstrated through visual examples before being adopted by the agent. With this process you will run experiments to codify the user's taste into design documentation.
+Taste must be derived from the user and demonstrated through visual examples before being adopted by the agent. With this process you will run experiments to codify the user's taste into design principles.
+
+# The design doc
+
+`README.DESIGN.md` at the repository root is the design doc: the project's design bible, a rubric of principles that governs every design decision. If none exists, create it from [TEMPLATE.md](TEMPLATE.md). Its preamble is fixed text; keep it verbatim.
+
+The doc holds confirmed principles only; [PRINCIPLES.md](PRINCIPLES.md) defines what qualifies.
+
+Open design questions live in the issue tracker defined in `docs/agents/issue-tracker.md` (if the repo defines none, ask the user where to track them), one issue per question:
+
+- Title it with the question ("How strongly should headings dominate body text?"); the body is one sentence naming the discipline and what prompted it.
+- Label it `Taste`, using the tracker's native labels and creating the label if missing. Where the tracker lacks labels, record it in the issue's frontmatter: `labels: [Taste]`.
 
 # Aligning on taste
 
-Use the projects `README.DESIGN.md` as the authoritative record. If none exists, create `README.DESIGN.md` at the repository root.
-
-1. Identify one unresolved design principle.
-2. Study the existing code base for established instances of this principle.
+1. Pick one open design question, in priority order: what the user asks for; an open `Taste` issue; a foundation discipline (see [Laying the foundation](#laying-the-foundation)).
+2. Study the code base for established instances of this question.
 3. **Survey:** present broadly contrasting examples to locate the region the user prefers.
 4. **Narrow:** hold the leading example fixed and vary one variable per round, until every claim you would write traces to a round where only that variable changed and the user chose.
-5. Propose the principle, each sentence citing the round that settled it.
-6. Document the confirmed principle within the design documentation.
+5. Propose the principle, each sentence citing the round that settled it, and ask whether it holds everywhere or only within a limit the user names.
+6. Save the confirmed principle to the design doc.
+7. Close the question's `Taste` issue with a comment containing the saved principle.
 
-Finish when the selected decision is documented, or record what remains unresolved if the user defers it.
+Finish when the principle is in the design doc and its `Taste` issue is closed. If the user defers the question, finish when it is filed as an open `Taste` issue.
 
-Remain focused on one principle, you can document unresolved design principles that arise at the bottom of the file.
+Keep the session on one question. File each side question that arises as a `Taste` issue at once, then carry on. When the session also settles another open `Taste` issue, ask the user before closing it.
 
 ## Visual decisions always require visual examples.
 
@@ -28,7 +38,7 @@ Before asking the user to choose or confirm a decision, present rendered example
 
 When the question uses structural terms (levels, groups, internal, external), label those parts on the rendered example, such as with an overlay, so you and the user mean the same thing.
 
-Prepare and show the comparison as the next step in exploration, then ask the user which visible difference drew them to their pick. A bare pick is a direction, not a principle. Choose the sample values yourself to make the differences visible. If visual examples cannot be presented, explain the limitation and keep the visual decision unresolved.
+Prepare and show the comparison as the next step in exploration, then ask the user which visible difference drew them to their pick. A bare pick is a direction, not a principle. Choose the sample values yourself to make the differences visible. If visual examples cannot be presented, explain the limitation and file the question as a `Taste` issue.
 
 Build every comparison on the principles already confirmed in the design doc, so each new learning extends what's decided rather than contradicting it. When a question needs to stretch a confirmed principle, such as pushing type further to test a bolder tone, keep the stretch recognisable as that principle and point it out to the user.
 
@@ -42,7 +52,7 @@ Design [DISCIPLINES.md](DISCIPLINES.md) are the taxonomy of our design documenta
 
 ## Laying the foundation
 
-When the user gives no direction and the design doc can't answer what to explore next, start with foundational disciplines such as tone, typography, color, and spacing; later decisions build on them. These are examples: [DISCIPLINES.md](DISCIPLINES.md) lists more, and even that list is open-ended.
+When the user gives no direction and no `Taste` issue is open, start with foundational disciplines such as tone, typography, color, and spacing; later decisions build on them. These are examples: [DISCIPLINES.md](DISCIPLINES.md) lists more, and even that list is open-ended.
 
 Each discipline spans several sessions, one question per session, explored on a representative screen from the project. Skip any question the design doc already answers. Example questions:
 
