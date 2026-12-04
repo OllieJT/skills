@@ -13,6 +13,7 @@ Match the project by its `origin` remote, since worktrees live outside these pat
 | 53 | github.com/DesignThen/the-board-brains |
 | 54 | github.com/DesignThen/spoons |
 | 55 | github.com/OllieJT/career |
+| 56 | github.com/DesignThen/stenly |
 
 Keep each prefix unique across projects. Add new owners here when allocating a prefix; the convention does not prescribe allocation order.
 
@@ -31,5 +32,7 @@ These are standing skips. Inspect current listeners before using other ports; th
 ## Exceptions
 
 - **Career / Chapters:** its existing `--built` mode shares the chosen development port. It uses the same launcher, not a separate Vite preview command.
+
+- **Stenly / desktop debugging:** Electron's Chrome DevTools Protocol (5650) and standalone React DevTools (5651) sit in the unallocated 50–59 band, since the scheme has no type for debugging listeners. Dev-only.
 
 Record future exceptions with the service, departure from the scheme, and reason. A temporary override leaves this catalog unchanged.
