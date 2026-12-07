@@ -1,10 +1,10 @@
 # Rubric: marketing homepage design
 
-Scores the design of a marketing homepage out of 10.0, viewed in a browser, top to bottom, at 375px, 768px, and 1440px widths. Bar: 8.0 to ship. Uncalibrated.
+Rates the design of a marketing homepage 0–10 on each criterion, viewed in a browser, top to bottom, at 375px, 768px, and 1440px widths. Uncalibrated.
 
 ## Criteria
 
-### Hierarchy (30%)
+### Hierarchy
 
 Does emphasis follow importance, in every section?
 
@@ -14,7 +14,7 @@ Does emphasis follow importance, in every section?
 - **5:** The order is right in most sections; in up to three, two elements compete for first read, or one emphasis level marks different kinds of content in different places.
 - **0:** In most sections nothing reads first, or the loudest elements carry the least important content.
 
-### Character (25%)
+### Character
 
 Does the page look like this brand and no other?
 
@@ -24,7 +24,7 @@ Does the page look like this brand and no other?
 - **5:** One or two distinguishing elements, confined to some sections; the remaining sections match layouts found on the competitors' pages.
 - **0:** Swapping in a competitor's logo and copy would need no other change.
 
-### Craft (25%)
+### Craft
 
 Does every detail hold to one system, at every width?
 
@@ -34,7 +34,7 @@ Does every detail hold to one system, at every width?
 - **5:** Up to six defects across the three widths, none breaking a section's layout.
 - **0:** More than twelve defects, or a section's layout breaks at any width.
 
-### Pacing (20%)
+### Pacing
 
 Does the page sustain the scroll from top to bottom?
 
@@ -46,13 +46,12 @@ Does the page sustain the scroll from top to bottom?
 
 ## Gates
 
-- Body text or a primary action falls below WCAG AA contrast: cap 7.9.
-- Content in any section is clipped or unreachable at 375px: cap 7.9.
+- Body text or a primary action falls below WCAG AA contrast.
+- Content in any section is clipped or unreachable at 375px.
 
 ## Scoring
 
 1. Run every criterion's check and record what you observed. Whatever you did not observe counts as unmet.
-2. Score every criterion 0–10, quoting the evidence. Score at an anchor only when you observed every clause of it; otherwise score below it.
-3. Total = sum of score × weight, to one decimal.
-4. Apply every failed gate's cap.
-5. Report the total, the per-criterion scores with evidence, and the one change that would raise the total most.
+2. Rate every criterion 0–10. Rate at an anchor only when you observed every clause of it; otherwise rate below it.
+3. Check every gate.
+4. Report every failed gate, then one bullet per criterion, `**<Criterion>:** <rating>/10`, with a sub-bullet for every issue that held it below 10, quoting the evidence.

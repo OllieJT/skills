@@ -1,10 +1,10 @@
 # Rubric: generative artwork
 
-Scores a generative art system out of 10.0, judged by graphic designers on twelve outputs from distinct seeds, each viewed whole and at 100% zoom. Bar: 7.5 to release the collection. Uncalibrated.
+Rates a generative art system 0–10 on each criterion, judged by graphic designers on twelve outputs from distinct seeds, each viewed whole and at 100% zoom. Uncalibrated.
 
 ## Criteria
 
-### Composition (25%)
+### Composition
 
 Does each output read as arranged on purpose?
 
@@ -14,7 +14,7 @@ Does each output read as arranged on purpose?
 - **5:** Eight are composed.
 - **0:** Four or fewer are composed.
 
-### Colour (20%)
+### Colour
 
 Does colour do a job in each output?
 
@@ -24,7 +24,7 @@ Does colour do a job in each output?
 - **5:** Eight pass, or all twelve pass with palettes that read as unrelated.
 - **0:** Four or fewer pass.
 
-### Voice (20%)
+### Voice
 
 Does the work carry an idea beyond its technique?
 
@@ -34,7 +34,7 @@ Does the work carry an idea beyond its technique?
 - **5:** One or two such decisions, or the idea is visible in only some outputs.
 - **0:** The outputs match the technique's stock output.
 
-### Range (20%)
+### Range
 
 Do the outputs vary while staying one body of work?
 
@@ -44,7 +44,7 @@ Do the outputs vary while staying one body of work?
 - **5:** Two or three structural groups, or one output reads as a different system.
 - **0:** One structural group, or three or more outputs read as different systems.
 
-### Finish (15%)
+### Finish
 
 Does the surface hold at full resolution?
 
@@ -56,13 +56,12 @@ Does the surface hold at full resolution?
 
 ## Gates
 
-- An output in the sample is blank or fails to render: cap 7.4.
-- An output differs when regenerated from its seed: cap 7.4.
+- An output in the sample is blank or fails to render.
+- An output differs when regenerated from its seed.
 
 ## Scoring
 
 1. Run every criterion's check and record what you observed. Whatever you did not observe counts as unmet.
-2. Score every criterion 0–10, quoting the evidence. Score at an anchor only when you observed every clause of it; otherwise score below it.
-3. Total = sum of score × weight, to one decimal.
-4. Apply every failed gate's cap.
-5. Report the total, the per-criterion scores with evidence, and the one change that would raise the total most.
+2. Rate every criterion 0–10. Rate at an anchor only when you observed every clause of it; otherwise rate below it.
+3. Check every gate.
+4. Report every failed gate, then one bullet per criterion, `**<Criterion>:** <rating>/10`, with a sub-bullet for every issue that held it below 10, quoting the evidence.

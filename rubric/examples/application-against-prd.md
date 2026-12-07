@@ -1,10 +1,10 @@
 # Rubric: application against its PRD
 
-Scores a software application out of 10.0 for how effectively it delivers its PRD. Evidence is behaviour the reviewer observed in the running application; code, documentation, and test results the reviewer did not produce are leads to follow, and count for nothing until observed. Bar: 8.0 to release. Uncalibrated.
+Rates how effectively a software application delivers its PRD, 0–10 on each criterion. Evidence is behaviour the reviewer observed in the running application; code, documentation, and test results the reviewer did not produce are leads to follow, and count for nothing until observed. Uncalibrated.
 
 ## Criteria
 
-### Coverage (40%)
+### Coverage
 
 What share of the PRD's must-have requirements work?
 
@@ -14,7 +14,7 @@ What share of the PRD's must-have requirements work?
 - **5:** Four in five must-haves pass.
 - **0:** Three in five or fewer pass.
 
-### Outcome (25%)
+### Outcome
 
 Can the PRD's primary persona finish the jobs the PRD exists for?
 
@@ -24,7 +24,7 @@ Can the PRD's primary persona finish the jobs the PRD exists for?
 - **5:** Every journey completes; exactly one needs a workaround or misses a stated target.
 - **0:** A journey stalls before its end.
 
-### Resilience (20%)
+### Resilience
 
 What happens off the happy path?
 
@@ -34,7 +34,7 @@ What happens off the happy path?
 - **5:** Up to one probe in five fails, none losing input.
 - **0:** More than two probes in five fail, or any probe loses input.
 
-### Restraint (15%)
+### Restraint
 
 Does everything shipped trace to the PRD?
 
@@ -46,13 +46,12 @@ Does everything shipped trace to the PRD?
 
 ## Gates
 
-- A must-have requirement is absent from the application: cap 7.9.
-- Any flow exposes or destroys another user's data: cap 7.9.
+- A must-have requirement is absent from the application.
+- Any flow exposes or destroys another user's data.
 
 ## Scoring
 
 1. Run every criterion's check and record what you observed. Whatever you did not observe counts as unmet.
-2. Score every criterion 0–10, quoting the evidence. Score at an anchor only when you observed every clause of it; otherwise score below it.
-3. Total = sum of score × weight, to one decimal.
-4. Apply every failed gate's cap.
-5. Report the total, the per-criterion scores with evidence, and the one change that would raise the total most.
+2. Rate every criterion 0–10. Rate at an anchor only when you observed every clause of it; otherwise rate below it.
+3. Check every gate.
+4. Report every failed gate, then one bullet per criterion, `**<Criterion>:** <rating>/10`, with a sub-bullet for every issue that held it below 10, quoting the evidence.
